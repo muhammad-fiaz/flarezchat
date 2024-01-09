@@ -48,3 +48,5 @@ app.*.map.json
 /ios/Runner/GoogleService-Info.plist
 !/assets/
 /android/app/google-services.json
+config.bat
+node_modules
